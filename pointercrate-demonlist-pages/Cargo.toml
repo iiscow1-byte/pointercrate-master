@@ -15,10 +15,10 @@ pointercrate-user-pages = {path = "../pointercrate-user-pages"}
 pointercrate-demonlist = {path = "../pointercrate-demonlist"}
 pointercrate-integrate = {path = "../pointercrate-integrate"}
 maud = "0.27.0"
-chrono = "0.4.44"
+chrono = "0.4.45"
 url = "2.5.8"
 async-trait = "0.1.89"
-log = "0.4.29"
+log = "0.4.32"
 sqlx = { workspace = true }
 
 [features]
